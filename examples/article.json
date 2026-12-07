@@ -1,0 +1,33 @@
+{
+  "guardado": "https://blog.rust-lang.org/2025/02/20/Rust-1.85.0/",
+  "en": {
+    "title": "Rust 1.85.0 makes the 2024 edition stable, the largest edition Rust has shipped",
+    "shortTitle": "Rust ships its 2024 edition",
+    "subtitle": "The release also brings async closures and a new attribute that hides trait implementations from compiler diagnostics",
+    "intro": "The Rust team released Rust 1.85.0 on February 20, 2025, and with it stabilized the Rust 2024 Edition. The release team calls it the largest edition the project has released: its summary lists 25 changes across the language, the standard library, Cargo, Rustdoc and Rustfmt.",
+    "keyPoints": [
+      "Rust 1.85.0 stabilizes the Rust 2024 Edition",
+      "Rust now supports async closures, with AsyncFn, AsyncFnMut and AsyncFnOnce added to the prelude",
+      "Editions have so far arrived on a three-year cadence: 2015, 2018 and 2021"
+    ],
+    "sections": [
+      {
+        "title": "What the edition changes",
+        "body": "Editions are how Rust ships opt-in changes that could otherwise break existing code. The 2024 summary counts 25 of them, from making extern blocks require the unsafe keyword to reserving the gen keyword for future generator blocks.\n\n%% 25 | changes listed in the Rust 2024 Edition summary\n\n> \"This is the largest edition we have released.\" — The Rust Release Team\n\nIn many cases cargo fix can automate the migration, and some projects will need no code changes at all."
+      },
+      {
+        "title": "Beyond the edition",
+        "body": "Rust 1.85.0 also stabilizes async closures, written async || {}, which return futures when called and can borrow from their captures. A new #[diagnostic::do_not_recommend] attribute lets library authors keep a trait implementation out of the compiler's suggestions."
+      }
+    ]
+  },
+  "hilo": {
+    "hook": "Rust 2024 is stable: 25 changes, the largest edition the project has shipped.",
+    "punchy": "Most projects can migrate with cargo fix, and some will not need to change a line."
+  },
+  "fuentes": [
+    { "title": "Announcing Rust 1.85.0 and Rust 2024 (Rust Blog)", "url": "https://blog.rust-lang.org/2025/02/20/Rust-1.85.0/" },
+    { "title": "Rust 2024 (The Rust Edition Guide)", "url": "https://doc.rust-lang.org/edition-guide/rust-2024/index.html" },
+    { "title": "RFC 3501: Rust 2024 edition", "url": "https://rust-lang.github.io/rfcs/3501-edition-2024.html" }
+  ]
+}

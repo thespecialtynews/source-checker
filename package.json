@@ -1,0 +1,21 @@
+{
+  "name": "source-checker",
+  "version": "0.1.0",
+  "description": "The fact checker The Specialty News runs on every AI-written story before saving it: code checks for figures and quotes, plus a small judge model against the downloaded sources.",
+  "author": "Oliver Erd",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --import tsx --test test/*.test.ts",
+    "stats": "tsx scripts/stats.ts",
+    "check": "tsx cli.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}
